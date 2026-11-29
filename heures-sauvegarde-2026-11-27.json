@@ -1,0 +1,632 @@
+{
+ "app": "heures-etudiant",
+ "version": 1,
+ "date": "2026-11-27T22:10:00Z",
+ "state": {
+  "acomptes": {
+   "2026-10": 817
+  },
+  "bulletins": [
+   {
+    "acompte": 817,
+    "agence": "Gojob Logistics",
+    "anBrut": 2111.17,
+    "anHeures": 171.5,
+    "brut": 1551.06,
+    "cet": 1,
+    "cetMontant": 325.74,
+    "cotSal": 330.88,
+    "cp": 170.63,
+    "debut": "2026-10-01",
+    "fin": "2026-10-31",
+    "heures": 126,
+    "id": "b2026-10",
+    "ifm": 155.11,
+    "jours": {
+     "1": 7,
+     "10": 7,
+     "12": 7,
+     "15": 7,
+     "16": 7,
+     "17": 7,
+     "19": 7,
+     "2": 7,
+     "20": 7,
+     "22": 7,
+     "23": 7,
+     "24": 7,
+     "29": 7,
+     "3": 7,
+     "30": 7,
+     "31": 7,
+     "8": 7,
+     "9": 7
+    },
+    "joursTrav": 18,
+    "missions": [
+     {
+      "client": "GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+      "debut": "2026-10-01",
+      "fin": "2026-10-03",
+      "heures": 21,
+      "num": "260926-374975",
+      "panierTaux": 4.8,
+      "paniers": 3,
+      "taux": 12.31
+     },
+     {
+      "client": "GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+      "debut": "2026-10-08",
+      "fin": "2026-10-10",
+      "heures": 28,
+      "num": "261006-859354",
+      "panierTaux": 4.8,
+      "paniers": 4,
+      "taux": 12.31
+     },
+     {
+      "client": "GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+      "debut": "2026-10-15",
+      "fin": "2026-10-20",
+      "heures": 35,
+      "num": "261015-108558",
+      "panierTaux": 4.8,
+      "paniers": 5,
+      "taux": 12.31
+     },
+     {
+      "client": "GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+      "debut": "2026-10-22",
+      "fin": "2026-10-24",
+      "heures": 21,
+      "num": "261023-838310",
+      "panierTaux": 4.8,
+      "paniers": 3,
+      "taux": 12.31
+     },
+     {
+      "client": "GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+      "debut": "2026-10-29",
+      "fin": "2026-10-31",
+      "heures": 21,
+      "num": "261027-575465",
+      "panierTaux": 4.8,
+      "paniers": 3,
+      "taux": 12.31
+     }
+    ],
+    "mois": "2026-10",
+    "nbPaniers": 18,
+    "netImposable": 1264.57,
+    "netPaye": 489.58,
+    "paniers": 86.4,
+    "pas": 0,
+    "salaireNet": 1220.18
+   },
+   {
+    "acompte": 100,
+    "agence": "Gojob Logistics",
+    "anBrut": 560.11,
+    "anHeures": 45.5,
+    "brut": 560.11,
+    "cet": 1,
+    "cetMontant": 117.63000000000001,
+    "cotSal": 119.49,
+    "cp": 61.620000000000005,
+    "debut": "2026-09-17",
+    "fin": "2026-09-26",
+    "heures": 45.5,
+    "id": "b2026-09",
+    "ifm": 56.010000000000005,
+    "jours": {
+     "17": 7,
+     "18": 8.75,
+     "19": 8.75,
+     "24": 7,
+     "25": 7,
+     "26": 7
+    },
+    "joursTrav": 6,
+    "missions": [
+     {
+      "client": "GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+      "debut": "2026-09-17",
+      "fin": "2026-09-19",
+      "heures": 24.5,
+      "num": "260920-818999",
+      "panierTaux": 4.8,
+      "paniers": 3,
+      "taux": 12.31
+     },
+     {
+      "client": "GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+      "debut": "2026-09-24",
+      "fin": "2026-09-26",
+      "heures": 21,
+      "num": "260926-243862",
+      "panierTaux": 4.8,
+      "paniers": 3,
+      "taux": 12.31
+     }
+    ],
+    "mois": "2026-09",
+    "nbPaniers": 6,
+    "netImposable": 456.65,
+    "netPaye": 369.42,
+    "paniers": 28.799999999999997,
+    "pas": 0,
+    "salaireNet": 440.62
+   }
+  ],
+  "cetM": {},
+  "entries": [
+   {
+    "date": "2026-10-01",
+    "h": 7,
+    "id": "oct01",
+    "mission": "Mission n°260926-374975 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-02",
+    "h": 7,
+    "id": "oct02",
+    "mission": "Mission n°260926-374975 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-03",
+    "h": 7,
+    "id": "oct03",
+    "mission": "Mission n°260926-374975 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-08",
+    "h": 7,
+    "id": "oct08",
+    "mission": "Mission n°261006-859354 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-09",
+    "h": 7,
+    "id": "oct09",
+    "mission": "Mission n°261006-859354 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-10",
+    "h": 7,
+    "id": "oct10",
+    "mission": "Mission n°261006-859354 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-12",
+    "h": 7,
+    "id": "oct12",
+    "mission": "Mission n°261006-859354 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-15",
+    "h": 7,
+    "id": "oct15",
+    "mission": "Mission n°261015-108558 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-16",
+    "h": 7,
+    "id": "oct16",
+    "mission": "Mission n°261015-108558 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-17",
+    "h": 7,
+    "id": "oct17",
+    "mission": "Mission n°261015-108558 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-19",
+    "h": 7,
+    "id": "oct19",
+    "mission": "Mission n°261015-108558 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-20",
+    "h": 7,
+    "id": "oct20",
+    "mission": "Mission n°261015-108558 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-22",
+    "h": 7,
+    "id": "oct22",
+    "mission": "Mission n°261023-838310 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-23",
+    "h": 7,
+    "id": "oct23",
+    "mission": "Mission n°261023-838310 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-24",
+    "h": 7,
+    "id": "oct24",
+    "mission": "Mission n°261023-838310 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-29",
+    "h": 7,
+    "id": "oct29",
+    "mission": "Mission n°261027-575465 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-30",
+    "h": 7,
+    "id": "oct30",
+    "mission": "Mission n°261027-575465 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-10-31",
+    "h": 7,
+    "id": "oct31",
+    "mission": "Mission n°261027-575465 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-09-17",
+    "h": 7,
+    "id": "mwz1unmwvc5f",
+    "mission": "Mission n°260920-818999 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-09-18",
+    "h": 8.75,
+    "id": "mwz1unmw3rq6",
+    "mission": "Mission n°260920-818999 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-09-19",
+    "h": 8.75,
+    "id": "mwz1unmw56ns",
+    "mission": "Mission n°260920-818999 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-09-24",
+    "h": 7,
+    "id": "mwz1unmwao65",
+    "mission": "Mission n°260926-243862 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-09-25",
+    "h": 7,
+    "id": "mwz1unmwsqbf",
+    "mission": "Mission n°260926-243862 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "date": "2026-09-26",
+    "h": 7,
+    "id": "mwz1unmwm9np",
+    "mission": "Mission n°260926-243862 – GXO LOGISTICS FASHION FRANCE - MONTEREAU SUR LE JA",
+    "panier": 4.8,
+    "source": "fiche",
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-05",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt16nyns",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-06",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt161a42",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-07",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt16ea8s",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-11",
+    "deb": "",
+    "ferie": true,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt16t65r",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-12",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt168jsg",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-14",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt1653zp",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-15",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt16p0ek",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-19",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 6,
+    "id": "mwzgjt16y5m6",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-20",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt1611u9",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-21",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt16dlsq",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-23",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt1694pf",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   },
+   {
+    "contrat": "",
+    "date": "2026-11-24",
+    "deb": "",
+    "ferie": false,
+    "fin": "",
+    "h": 7,
+    "id": "mwzgjt16gd91",
+    "mission": "",
+    "panier": 4.8,
+    "pause": 0,
+    "taux": 12.31
+   }
+  ],
+  "missions": [
+   {
+    "agence": "Gojob Logistics",
+    "amen": "2026-11-23",
+    "client": "GXO Logistics (site Zalando GF8)",
+    "debut": "2026-11-19",
+    "essai": 2,
+    "fin": "2026-11-21",
+    "hDeb": "13:30",
+    "hFin": "21:00",
+    "hebdo": 21,
+    "id": "c-gojob-261118",
+    "jours": [
+     4,
+     5,
+     6
+    ],
+    "lieu": "1 rue Antoine de Saint-Exupéry, 77950 Montereau-sur-le-Jard",
+    "num": "261118-801234",
+    "panier": 4.8,
+    "pause": 30,
+    "poste": "Agent logistique polyvalent",
+    "taux": 12.31
+   }
+  ],
+  "moisPrev": {
+   "2026-11": 10
+  },
+  "plans": [
+   {
+    "contrat": "c-gojob-261118",
+    "date": "2026-11-30",
+    "deb": "13:30",
+    "fin": "21:00",
+    "h": 7,
+    "id": "pmwyzunvoroyb",
+    "mission": "Agent logistique polyvalent – GXO Logistics (site Zalando GF8)",
+    "pause": 30,
+    "statut": "pris"
+   },
+   {
+    "contrat": "c-gojob-261118",
+    "date": "2026-12-01",
+    "deb": "13:30",
+    "fin": "21:00",
+    "h": 7,
+    "id": "pmwyzunvojrtj",
+    "mission": "Agent logistique polyvalent – GXO Logistics (site Zalando GF8)",
+    "pause": 30,
+    "statut": "pris"
+   }
+  ],
+  "settings": {
+   "alerte": 75,
+   "cet": 1,
+   "debut": "2026-10-21",
+   "ete": {
+    "au": "2027-08-31",
+    "du": "2027-06-01",
+    "h": 35,
+    "j": 5,
+    "on": 1
+   },
+   "hj": 7,
+   "interim": 1,
+   "jours": 3,
+   "panier": 4.8,
+   "quota": 964,
+   "ry": {
+    "att": 0,
+    "freq": 1,
+    "mode": "semaine",
+    "moy": 15,
+    "week": [
+     0,
+     7,
+     0,
+     0,
+     7,
+     7,
+     7
+    ]
+   },
+   "taux": 12.31,
+   "titre": "2027-10-20",
+   "titres": [
+    {
+     "debut": "2025-09-12",
+     "fin": "2026-10-20",
+     "id": "tmwz3w5sl"
+    }
+   ],
+   "trV2": 1,
+   "tranche": "complet"
+  }
+ }
+}

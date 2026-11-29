@@ -1,0 +1,9 @@
+{
+  "name": "mes-heures-robot",
+  "private": true,
+  "description": "Robot des rappels de mission (notifications push)",
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "web-push": "^3.6.7"
+  }
+}
