@@ -1,5 +1,5 @@
 // Mes heures étudiant — cache hors connexion
-const V = 'mes-heures-v21';
+const V = 'mes-heures-v27';
 const CORE = ['./', './index.html', './manifest.json', './firebase-config.js', './lib/pdf.min.js', './lib/pdf.worker.min.js',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './bg/pluie.jpg', './fonts/bangers.woff2'];
 self.addEventListener('install', e => {
